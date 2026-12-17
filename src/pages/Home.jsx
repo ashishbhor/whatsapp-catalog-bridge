@@ -40,7 +40,7 @@ const Home = () => {
     ProductImage,
     ProductImage1,
     ProductImage2,
-    ProductImage3
+    ProductImage3,
   ]);
 
   const [selectedPack, setSelectedPack] = useState("30gm");
@@ -75,7 +75,7 @@ const Home = () => {
 
   const decreaseQuantity = () => {
     setQuantity((currentQuantity) =>
-      currentQuantity > 1 ? currentQuantity - 1 : 1
+      currentQuantity > 1 ? currentQuantity - 1 : 1,
     );
   };
 
@@ -89,7 +89,7 @@ const Home = () => {
       },
       {
         threshold: 0.1,
-      }
+      },
     );
 
     const masonryObserver = new IntersectionObserver(
@@ -101,7 +101,7 @@ const Home = () => {
       },
       {
         threshold: 0.1,
-      }
+      },
     );
 
     if (splitTriggerRef.current) {
@@ -236,9 +236,7 @@ const Home = () => {
                 <p className="mt-2 text-sm font-medium text-[#29251f]">
                   Ayurvedic
                 </p>
-                <p className="text-xs text-[#8a8177] mt-1">
-                  Natural blend
-                </p>
+                <p className="text-xs text-[#8a8177] mt-1">Natural blend</p>
               </div>
 
               <div className="rounded-2xl bg-white/70 px-4 py-4">
@@ -246,9 +244,7 @@ const Home = () => {
                 <p className="mt-2 text-sm font-medium text-[#29251f]">
                   Fragrant
                 </p>
-                <p className="text-xs text-[#8a8177] mt-1">
-                  Natural aroma
-                </p>
+                <p className="text-xs text-[#8a8177] mt-1">Natural aroma</p>
               </div>
 
               <div className="rounded-2xl bg-white/70 px-4 py-4">
@@ -256,9 +252,7 @@ const Home = () => {
                 <p className="mt-2 text-sm font-medium text-[#29251f]">
                   Daily Ritual
                 </p>
-                <p className="text-xs text-[#8a8177] mt-1">
-                  For bathing
-                </p>
+                <p className="text-xs text-[#8a8177] mt-1">For bathing</p>
               </div>
             </div>
 
@@ -270,9 +264,7 @@ const Home = () => {
                   ₹{totalPrice}
                 </h2>
 
-                <span className="text-sm text-[#1f1c19]">
-                  / pack
-                </span>
+                <span className="text-sm text-[#1f1c19]">/ pack</span>
               </div>
             </div>
 
@@ -326,9 +318,7 @@ const Home = () => {
                   −
                 </button>
 
-                <span className="font-medium text-[#29251f]">
-                  {quantity}
-                </span>
+                <span className="font-medium text-[#29251f]">{quantity}</span>
 
                 <button
                   onClick={increaseQuantity}
@@ -337,11 +327,6 @@ const Home = () => {
                   +
                 </button>
               </div>
-
-              <button className="flex-1 h-12 rounded-xl bg-[#6b3d2e] text-white font-medium hover:bg-[#542f24] transition">
-                Add to Cart
-              </button>
-
               <button className="flex-1 h-12 rounded-xl border border-[#6b3d2e] text-[#6b3d2e] font-medium hover:bg-[#6b3d2e] hover:text-white transition">
                 Buy Now
               </button>
@@ -388,10 +373,7 @@ const Home = () => {
 
       <section className="min-h-screen bg-black">
         <div className="flex flex-col items-center gap-14 w-7xl min-h-screen mx-auto">
-          <div
-            ref={splitTriggerRef}
-            className="mt-10 "
-          >
+          <div ref={splitTriggerRef} className="mt-10 ">
             {showSplitText && (
               <SplitText
                 text=" GP Gift Shop"
@@ -408,15 +390,10 @@ const Home = () => {
                 onLetterAnimationComplete={handleAnimationComplete}
                 showCallback
               />
-              
             )}
-            
           </div>
 
-          <div
-            ref={masonryTriggerRef}
-            className="w-full box-content bg-black"
-          >
+          <div ref={masonryTriggerRef} className="w-full box-content bg-black">
             {showMasonry && (
               <Masonry
                 items={items}
