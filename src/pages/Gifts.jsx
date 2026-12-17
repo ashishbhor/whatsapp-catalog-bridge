@@ -1,7 +1,3 @@
-
-
-// Replace these sample image URLs with your own product photos whenever you are ready.
-// Keeping them in one object makes the whole page easy to update.
 const IMAGES = {
   giftStack:
     "https://images.pexels.com/photos/4397844/pexels-photo-4397844.jpeg",
@@ -320,7 +316,7 @@ function SectionHeading({ eyebrow, icon, title, copy, dark = false }) {
         {eyebrow}
       </Eyebrow>
       <h2
-        className={`mt-5 text-3xl font-black leading-tight tracking-[-0.025em] sm:text-4xl ${
+        className={`mt-5 text-3xl font-black leading-tight tracking-tight sm:text-4xl ${
           dark ? "text-white" : "text-[#3D2520]"
         }`}
       >
@@ -427,7 +423,7 @@ export default function Gifts() {
               <img
                 src={IMAGES.giftStack}
                 alt="A cheerful stack of gift boxes"
-                className="h-[500px] rounded-lg object-cover sm:h-[580px]"
+                className="h-125 rounded-lg object-cover sm:h-145"
                 decoding="async"
                 fetchPriority="high"
               />
@@ -513,7 +509,7 @@ export default function Gifts() {
         </div>
 
         <div className="mt-12 grid gap-5 lg:grid-cols-[1.08fr_0.92fr]">
-          <article className="relative min-h-[520px] overflow-hidden rounded-xl bg-[#4B2823]">
+          <article className="relative min-h-130 overflow-hidden rounded-xl bg-[#4B2823]">
             <img
               src={IMAGES.couple}
               alt="A couple hiding behind beautifully wrapped gifts"
@@ -521,7 +517,7 @@ export default function Gifts() {
               loading="lazy"
               decoding="async"
             />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#2E1815] via-[#2E1815]/80 to-transparent p-7 pt-24 text-white sm:p-9">
+            <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-[#2E1815] via-[#2E1815]/80 to-transparent p-7 pt-24 text-white sm:p-9">
               <span className="inline-flex rounded-full bg-white/20 px-3 py-1.5 text-sm font-bold backdrop-blur-sm">
                 Couple favourite
               </span>
@@ -686,7 +682,7 @@ export default function Gifts() {
           />
 
           <div className="mt-12 grid gap-5 lg:grid-cols-[1.18fr_0.82fr]">
-            <article className="group relative min-h-[540px] overflow-hidden rounded-xl bg-[#D9D0C9]">
+            <article className="group relative min-h-135 overflow-hidden rounded-xl bg-[#D9D0C9]">
               <img
                 src={HOME_DECOR[0].image}
                 alt={HOME_DECOR[0].alt}
@@ -694,7 +690,7 @@ export default function Gifts() {
                 loading="lazy"
                 decoding="async"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#251D19] via-[#251D19]/75 to-transparent p-7 pt-28 text-white sm:p-9">
+              <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-[#251D19] via-[#251D19]/75 to-transparent p-7 pt-28 text-white sm:p-9">
                 <span className="grid h-11 w-11 place-items-center rounded-lg bg-white/20 backdrop-blur-sm">
                   <Icon name={HOME_DECOR[0].icon} className="h-5 w-5" />
                 </span>
@@ -746,7 +742,7 @@ export default function Gifts() {
               <Eyebrow icon="wand" dark>
                 Your gift, your way
               </Eyebrow>
-              <h2 className="mt-5 text-3xl font-black tracking-[-0.025em] sm:text-4xl">
+              <h2 className="mt-5 text-3xl font-black tracking-tight sm:text-4xl">
                 Have a gift idea you do not see here?
               </h2>
               <p className="mt-4 max-w-xl text-lg leading-8 text-[#EAD8D2]">
