@@ -213,7 +213,7 @@ const Home = () => {
 
   return (
     <main>
-      <section className="mt-24 flex min-h-0 w-full items-start justify-center px-4 pb-10 pt-6 sm:mt-20 sm:min-h-screen sm:items-center sm:px-6 sm:py-16 lg:mt-10">
+      <section className="mt-28 flex min-h-0 w-full items-start justify-center px-4 pb-10 pt-7 sm:mt-20 sm:min-h-screen sm:items-center sm:px-6 sm:py-16 lg:mt-10">
         <div className="flex min-h-0 w-full max-w-7xl flex-col gap-5 overflow-hidden rounded-3xl p-3 sm:gap-10 sm:p-6 lg:min-h-[45rem] lg:flex-row lg:gap-10 lg:rounded-4xl lg:p-12">
           <div className="flex w-full min-w-0 flex-col justify-center px-1 sm:px-2 lg:w-1/2 lg:px-8">
             <p className="mb-3 hidden text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b6b3f] sm:mb-4 sm:text-sm sm:tracking-[0.25em] lg:block">
@@ -223,9 +223,6 @@ const Home = () => {
             <h1 className="text-[2rem] font-semibold tracking-tight text-[#160e02] leading-[1.08] sm:text-5xl lg:text-6xl">
               सुगंधित उटणे
             </h1>
-            <p className="order-2 mb-1 mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b6b3f] sm:text-sm lg:hidden">
-              Ayurvedic • Natural • Traditional
-            </p>
             <div className="order-3 mt-2 lg:hidden">
               <div
                 className="product-gallery-track -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3"
@@ -246,8 +243,8 @@ const Home = () => {
                   </div>
                 ))}
               </div>
-              <p className="px-1 text-center text-[11px] font-medium tracking-[0.16em] text-[#75695e]">
-                SWIPE TO EXPLORE · {galleryImages.length} PHOTOS
+              <p className="mt-1 px-1 text-center text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b6b3f] sm:text-sm">
+                Ayurvedic • Natural • Traditional
               </p>
             </div>
 
