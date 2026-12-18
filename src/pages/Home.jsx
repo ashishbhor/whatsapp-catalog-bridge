@@ -213,14 +213,14 @@ const Home = () => {
 
   return (
     <main>
-      <section className="min-h-screen flex items-center justify-center px-6 py-16 mt-10">
-        <div className="w-full max-w-7xl min-h-180 rounded-4xl p-8 lg:p-12 flex flex-col lg:flex-row gap-10">
-          <div className="w-full lg:w-1/2 flex flex-col justify-center px-2 lg:px-8">
+      <section className="mt-6 flex min-h-screen w-full items-center justify-center px-4 py-10 sm:mt-10 sm:px-6 sm:py-16">
+        <div className="flex min-h-0 w-full max-w-7xl flex-col gap-8 overflow-hidden rounded-3xl p-4 sm:gap-10 sm:p-6 lg:min-h-[45rem] lg:flex-row lg:rounded-4xl lg:p-12">
+          <div className="flex w-full min-w-0 flex-col justify-center px-1 sm:px-2 lg:w-1/2 lg:px-8">
             <p className="text-sm tracking-[0.25em] uppercase text-[#8b6b3f] font-medium mb-4">
               Ayurvedic • Natural • Traditional
             </p>
 
-            <h1 className="text-5xl lg:text-6xl font-semibold tracking-tight text-[#160e02] leading-[1.05]">
+            <h1 className="text-4xl font-semibold tracking-tight text-[#160e02] leading-[1.05] sm:text-5xl lg:text-6xl">
               सुगंधित उटणे
             </h1>
 
@@ -230,7 +230,7 @@ const Home = () => {
               experience.
             </p>
 
-            <div className="mt-8 grid grid-cols-3 gap-3 max-w-xl">
+            <div className="mt-8 grid max-w-xl grid-cols-1 gap-3 min-[420px]:grid-cols-3">
               <div className="rounded-2xl bg-white/70 px-4 py-4">
                 <p className="text-xl">🌿</p>
                 <p className="mt-2 text-sm font-medium text-[#29251f]">
@@ -273,7 +273,7 @@ const Home = () => {
                 Select Pack Size
               </p>
 
-              <div className="flex gap-3">
+              <div className="flex w-full max-w-md gap-2 sm:gap-3">
                 <button
                   onClick={() => setSelectedPack("30gm")}
                   className={`px-5 py-3 rounded-xl border-2 text-sm font-medium transition ${
@@ -309,8 +309,8 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="mt-7 flex flex-col sm:flex-row gap-4">
-              <div className="flex items-center justify-between w-full sm:w-32 h-12 px-3 rounded-xl border border-[#d5cabe] bg-white">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:gap-4">
+              <div className="flex h-12 w-full items-center justify-between rounded-xl border border-[#d5cabe] bg-white px-3 sm:w-32">
                 <button
                   onClick={decreaseQuantity}
                   className="text-xl text-[#29251f]"
@@ -339,7 +339,7 @@ const Home = () => {
             </div>
           </div>
 
-          <div className="w-full lg:w-1/2 flex flex-col">
+          <div className="flex w-full min-w-0 flex-col lg:w-1/2">
             <div className="aspect-3/2 w-full overflow-hidden rounded-[28px] bg-[#eee5d8]">
               <img
                 src={galleryImages[0]}
@@ -348,7 +348,7 @@ const Home = () => {
               />
             </div>
 
-            <div className="grid grid-cols-3 gap-4 mt-4">
+            <div className="mt-3 grid grid-cols-3 gap-2 sm:mt-4 sm:gap-4">
               {galleryImages.map((image, index) => (
                 <button
                   key={index}
@@ -372,12 +372,12 @@ const Home = () => {
       </section>
 
       <section className="min-h-screen bg-black">
-        <div className="flex flex-col items-center gap-14 w-7xl min-h-screen mx-auto">
+        <div className="mx-auto flex min-h-screen w-full max-w-7xl flex-col items-center gap-8 px-4 py-8 sm:gap-14 sm:px-6">
           <div ref={splitTriggerRef} className="mt-10 ">
             {showSplitText && (
               <SplitText
                 text=" GP Gift Shop"
-                className="text-6xl text-white leading-normal font-bold text-center"
+                className="text-4xl font-bold leading-tight text-center text-white sm:text-5xl lg:text-6xl"
                 delay={50}
                 duration={1.75}
                 ease="power3.out"
@@ -393,7 +393,7 @@ const Home = () => {
             )}
           </div>
 
-          <div ref={masonryTriggerRef} className="w-full box-content bg-black">
+          <div ref={masonryTriggerRef} className="box-border w-full min-w-0 bg-black">
             {showMasonry && (
               <Masonry
                 items={items}
@@ -411,7 +411,7 @@ const Home = () => {
         </div>
       </section>
 
-      <section className="min-h-screen flex items-center justify-center bg-black">
+      <section className="flex min-h-[60vh] w-full items-center justify-center overflow-hidden bg-black px-4 py-12 sm:min-h-screen">
         <ImgScroll />
       </section>
       <Footer />
