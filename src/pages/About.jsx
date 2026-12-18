@@ -188,7 +188,7 @@ export default function About() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#FFF9F5] font-sans text-[#2D211D] selection:bg-[#F5C6BC] selection:text-[#4F231D]">
       {/* Hero */}
-      <section className="relative border-b border-[#EADFD9] mt-18">
+      <section className="relative mt-20 border-b border-[#EADFD9] sm:mt-18">
         <div
           aria-hidden="true"
           className="absolute -right-24 top-16 h-72 w-72 rounded-full bg-[#F7DDD5] opacity-70 blur-3xl"
@@ -222,12 +222,12 @@ export default function About() {
           </div>
 
           <div className="relative mx-auto w-full max-w-lg lg:mx-0 lg:justify-self-end">
-            <div className="absolute -left-5 -top-5 h-full w-full rounded-xl border-2 border-[#D9B7AC]" />
+            <div className="absolute -left-2 -top-2 h-full w-full rounded-xl border-2 border-[#D9B7AC] sm:-left-5 sm:-top-5" />
             <div className="relative overflow-hidden rounded-xl border border-[#E0D0CA] bg-white p-3 shadow-[0_18px_50px_rgba(70,40,32,0.12)]">
               <img
                 src={IMAGES.hero}
                 alt="A person holding a joyful stack of gift boxes"
-                className="h-[520px] w-full rounded-lg object-cover object-center sm:h-[600px]"
+                className="h-[320px] w-full rounded-lg object-cover object-center min-[420px]:h-[380px] sm:h-[460px] lg:h-[560px]"
                 decoding="async"
                 fetchPriority="high"
               />
@@ -259,7 +259,7 @@ export default function About() {
             <p className="text-sm font-extrabold uppercase tracking-[0.2em] text-[#9B6257]">
               A note from us
             </p>
-            <h2 className="mt-3 text-3xl font-black tracking-[-0.025em] text-[#3D2520] sm:text-4xl">
+            <h2 className="mt-3 text-2xl font-black tracking-[-0.025em] text-[#3D2520] sm:text-3xl lg:text-4xl">
               Every gift carries a little piece of your heart.
             </h2>
           </div>
@@ -303,7 +303,7 @@ export default function About() {
             <img
               src={IMAGES.couples}
               alt="A couple holding beautifully wrapped gifts in front of a festive wreath"
-              className="h-[360px] w-full rounded-lg object-cover sm:h-[460px]"
+              className="h-[280px] w-full rounded-lg object-cover sm:h-[360px] lg:h-[460px]"
               loading="lazy"
               decoding="async"
             />

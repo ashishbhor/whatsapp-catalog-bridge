@@ -316,7 +316,7 @@ function SectionHeading({ eyebrow, icon, title, copy, dark = false }) {
         {eyebrow}
       </Eyebrow>
       <h2
-        className={`mt-5 text-3xl font-black leading-tight tracking-tight sm:text-4xl ${
+        className={`mt-5 text-2xl font-black leading-tight tracking-tight sm:text-3xl lg:text-4xl ${
           dark ? "text-white" : "text-[#3D2520]"
         }`}
       >
@@ -333,40 +333,6 @@ function SectionHeading({ eyebrow, icon, title, copy, dark = false }) {
   );
 }
 
-function ProductCard({ product }) {
-  return (
-    <article className="group overflow-hidden rounded-xl border border-[#E8DCD6] bg-white transition motion-safe:hover:-translate-y-1 hover:border-[#D3B1A7]">
-      <div className="relative overflow-hidden bg-[#F1EAE6]">
-        <img
-          src={product.image}
-          alt={product.alt}
-          className="h-56 w-full object-cover transition duration-500 motion-safe:group-hover:scale-[1.03]"
-          loading="lazy"
-          decoding="async"
-        />
-        {product.tag && (
-          <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-sm font-extrabold text-[#6F352D] shadow-sm">
-            {product.tag}
-          </span>
-        )}
-      </div>
-      <div className="p-5">
-        <h3 className="text-xl font-extrabold text-[#3D2520]">
-          {product.name}
-        </h3>
-        <p className="mt-2 leading-7 text-[#77645C]">{product.note}</p>
-        <a
-          href={LINKS.enquiry}
-          className="mt-5 inline-flex min-h-11 items-center gap-2 font-extrabold text-[#7D3E35] outline-none hover:text-[#5E2A23] focus-visible:ring-2 focus-visible:ring-[#A96559]"
-        >
-          Ask about this gift
-          <Icon name="arrow" className="h-4 w-4" />
-        </a>
-      </div>
-    </article>
-  );
-}
-
 export default function Gifts() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#FFF9F5] font-sans text-[#2D211D] selection:bg-[#F5C6BC] selection:text-[#4F231D]">
@@ -376,13 +342,13 @@ export default function Gifts() {
           aria-hidden="true"
           className="absolute -left-24 top-10 h-72 w-72 rounded-full bg-[#F8E1D9] opacity-80 blur-3xl"
         />
-        <div className="relative mx-auto grid max-w-6xl gap-12 px-6 py-16 sm:px-8 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:px-12 lg:py-24">
+        <div className="relative mx-auto grid w-full max-w-6xl min-w-0 gap-10 px-4 py-12 sm:gap-12 sm:px-8 sm:py-16 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:px-12 lg:py-24">
           <div>
             <Eyebrow icon="gift">The GP Gift Shop collection</Eyebrow>
             <h1 className="mt-6 max-w-2xl text-4xl font-black leading-[1.07] tracking-[-0.04em] text-[#3D2520] sm:text-5xl lg:text-6xl">
               A gift for every person, moment & memory.
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-[#6F5B53]">
+            <p className="mt-6 max-w-xl text-base leading-7 text-[#6F5B53] sm:text-lg sm:leading-8">
               Explore romantic surprises, festive favourites, customized gifts,
               and beautiful home décor—all thoughtfully brought together in one
               joyful collection.
@@ -418,22 +384,22 @@ export default function Gifts() {
             </div>
           </div>
 
-          <div className="relative mx-auto grid w-full max-w-lg grid-cols-[1.08fr_0.92fr] gap-3 lg:mx-0 lg:justify-self-end">
+          <div className="relative mx-auto grid w-full min-w-0 max-w-lg grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] gap-2 sm:gap-3 lg:mx-0 lg:justify-self-end">
             <div className="overflow-hidden rounded-xl border border-[#E1D1CA] bg-white p-2 shadow-[0_16px_45px_rgba(70,40,32,0.12)]">
               <img
                 src={IMAGES.giftStack}
                 alt="A cheerful stack of gift boxes"
-                className="h-125 rounded-lg object-cover sm:h-145"
+                className="h-72 w-full rounded-lg object-cover sm:h-96 lg:h-[36rem]"
                 decoding="async"
                 fetchPriority="high"
               />
             </div>
-            <div className="mt-16 flex flex-col gap-3">
+            <div className="mt-4 flex min-w-0 flex-col gap-3 sm:mt-10 lg:mt-16">
               <div className="overflow-hidden rounded-xl border border-[#E1D1CA] bg-white p-2 shadow-[0_12px_35px_rgba(70,40,32,0.1)]">
                 <img
                   src={IMAGES.couple}
                   alt="Two people holding festive gifts"
-                  className="h-56 rounded-lg object-cover sm:h-64"
+                  className="h-44 w-full rounded-lg object-cover sm:h-56 lg:h-64"
                   decoding="async"
                   fetchPriority="high"
                 />
