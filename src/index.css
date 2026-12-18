@@ -79,3 +79,20 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Compact, native-feeling horizontal product gallery on small screens. */
+.product-gallery-track {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+.product-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-gallery-track {
+    scroll-behavior: auto;
+  }
+}
