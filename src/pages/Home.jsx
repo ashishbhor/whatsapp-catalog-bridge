@@ -213,34 +213,58 @@ const Home = () => {
 
   return (
     <main>
-      <section className="mt-6 flex min-h-screen w-full items-center justify-center px-4 py-10 sm:mt-10 sm:px-6 sm:py-16">
-        <div className="flex min-h-0 w-full max-w-7xl flex-col gap-8 overflow-hidden rounded-3xl p-4 sm:gap-10 sm:p-6 lg:min-h-[45rem] lg:flex-row lg:rounded-4xl lg:p-12">
+      <section className="mt-16 flex min-h-0 w-full items-start justify-center px-4 pb-10 pt-5 sm:mt-20 sm:min-h-screen sm:items-center sm:px-6 sm:py-16 lg:mt-10">
+        <div className="flex min-h-0 w-full max-w-7xl flex-col gap-5 overflow-hidden rounded-3xl p-3 sm:gap-10 sm:p-6 lg:min-h-[45rem] lg:flex-row lg:gap-10 lg:rounded-4xl lg:p-12">
           <div className="flex w-full min-w-0 flex-col justify-center px-1 sm:px-2 lg:w-1/2 lg:px-8">
-            <p className="text-sm tracking-[0.25em] uppercase text-[#8b6b3f] font-medium mb-4">
+            <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b6b3f] sm:mb-4 sm:text-sm sm:tracking-[0.25em]">
               Ayurvedic • Natural • Traditional
             </p>
 
-            <h1 className="text-4xl font-semibold tracking-tight text-[#160e02] leading-[1.05] sm:text-5xl lg:text-6xl">
+            <h1 className="text-[2rem] font-semibold tracking-tight text-[#160e02] leading-[1.08] sm:text-5xl lg:text-6xl">
               सुगंधित उटणे
             </h1>
+            <div className="mt-5 lg:hidden">
+              <div
+                className="product-gallery-track -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3"
+                aria-label="Swipe to view product photos"
+              >
+                {galleryImages.map((image, index) => (
+                  <div
+                    key={image}
+                    className="w-[84%] min-w-[84%] snap-center overflow-hidden rounded-[1.6rem] border border-white/70 bg-[#f5eee5] shadow-[0_14px_35px_rgba(66,45,28,0.12)]"
+                  >
+                    <img
+                      src={image}
+                      alt={`Sughandit Utaan product view ${index + 1}`}
+                      className="aspect-[1/1.03] w-full object-cover"
+                      loading={index === 0 ? "eager" : "lazy"}
+                      decoding="async"
+                    />
+                  </div>
+                ))}
+              </div>
+              <p className="px-1 text-center text-[11px] font-medium tracking-[0.16em] text-[#75695e]">
+                SWIPE TO EXPLORE · {galleryImages.length} PHOTOS
+              </p>
+            </div>
 
-            <p className="mt-6 max-w-xl text-base lg:text-lg leading-8 text-[#3d3b39]">
+            <p className="mt-4 max-w-xl text-sm leading-6 text-[#3d3b39] sm:mt-6 sm:text-base sm:leading-8 lg:text-lg">
               A traditional Ayurvedic blend made with fragrant natural
               ingredients for a refreshing, cleansing and soothing bathing
               experience.
             </p>
 
-            <div className="mt-8 grid max-w-xl grid-cols-1 gap-3 min-[420px]:grid-cols-3">
-              <div className="rounded-2xl bg-white/70 px-4 py-4">
-                <p className="text-xl">🌿</p>
-                <p className="mt-2 text-sm font-medium text-[#29251f]">
+            <div className="mt-5 grid max-w-xl grid-cols-3 gap-2 sm:mt-8 sm:gap-3">
+              <div className="rounded-xl bg-white/65 px-2.5 py-3 sm:rounded-2xl sm:px-4 sm:py-4">
+                <p className="text-base sm:text-xl">🌿</p>
+                <p className="mt-1 text-[11px] font-semibold leading-tight text-[#29251f] sm:mt-2 sm:text-sm">
                   Ayurvedic
                 </p>
-                <p className="text-xs text-[#8a8177] mt-1">Natural blend</p>
+                <p className="mt-1 hidden text-xs text-[#8a8177] min-[390px]:block">Natural blend</p>
               </div>
 
               <div className="rounded-2xl bg-white/70 px-4 py-4">
-                <p className="text-xl">✨</p>
+                <p className="text-base sm:text-xl">✨</p>
                 <p className="mt-2 text-sm font-medium text-[#29251f]">
                   Fragrant
                 </p>
@@ -248,7 +272,7 @@ const Home = () => {
               </div>
 
               <div className="rounded-2xl bg-white/70 px-4 py-4">
-                <p className="text-xl">🛁</p>
+                <p className="text-base sm:text-xl">🛁</p>
                 <p className="mt-2 text-sm font-medium text-[#29251f]">
                   Daily Ritual
                 </p>
@@ -256,11 +280,11 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="mt-8">
+            <div className="mt-5 sm:mt-8">
               <p className="text-sm text-[#8a8177]">Starting from</p>
 
               <div className="flex items-center gap-3 mt-1">
-                <h2 className="text-4xl font-semibold text-[#000000]">
+                <h2 className="text-3xl font-semibold text-[#000000] sm:text-4xl">
                   ₹{totalPrice}
                 </h2>
 
@@ -268,7 +292,7 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="mt-6">
+            <div className="mt-4 sm:mt-6">
               <p className="text-sm font-medium text-[#29251f] mb-3">
                 Select Pack Size
               </p>
@@ -309,8 +333,8 @@ const Home = () => {
               </div>
             </div>
 
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:gap-4">
-              <div className="flex h-12 w-full items-center justify-between rounded-xl border border-[#d5cabe] bg-white px-3 sm:w-32">
+            <div className="mt-5 flex flex-row items-center gap-3 sm:mt-7 sm:gap-4">
+              <div className="flex h-10 w-[116px] shrink-0 items-center justify-between rounded-xl border border-[#d5cabe] bg-white px-3 sm:h-12 sm:w-32">
                 <button
                   onClick={decreaseQuantity}
                   className="text-xl text-[#29251f]"
@@ -327,19 +351,19 @@ const Home = () => {
                   +
                 </button>
               </div>
-              <button className="flex-1 h-12 rounded-xl border border-[#6b3d2e] text-[#6b3d2e] font-medium hover:bg-[#6b3d2e] hover:text-white transition">
+              <button className="h-10 min-w-0 flex-1 rounded-xl border border-[#6b3d2e] px-3 text-sm font-medium text-[#6b3d2e] transition hover:bg-[#6b3d2e] hover:text-white sm:h-12">
                 Buy Now
               </button>
             </div>
 
-            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs text-[#81776c]">
+            <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1.5 text-[10px] leading-5 text-[#81776c] sm:mt-6 sm:gap-x-6 sm:gap-y-2 sm:text-xs">
               <span>✓ Traditional Ayurvedic blend</span>
               <span>✓ Naturally fragrant</span>
               <span>✓ Made for everyday bathing</span>
             </div>
           </div>
 
-          <div className="flex w-full min-w-0 flex-col lg:w-1/2">
+          <div className="hidden w-full min-w-0 flex-col lg:flex lg:w-1/2">
             <div className="aspect-3/2 w-full overflow-hidden rounded-[28px] bg-[#eee5d8]">
               <img
                 src={galleryImages[0]}
