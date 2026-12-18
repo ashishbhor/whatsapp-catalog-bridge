@@ -152,31 +152,6 @@ const CUSTOM_PRODUCTS = [
   },
 ];
 
-const HOME_DECOR = [
-  {
-    name: "Statement Wall Décor",
-    note: "Frames, artwork, mirrors, and pieces that make a room feel personal.",
-    image: IMAGES.livingRoom,
-    alt: "Warm living room styled with wall decoration",
-    icon: "frame",
-    featured: true,
-  },
-  {
-    name: "Decorative Lamps",
-    note: "A warm glow for desks, bedrooms, and cozy corners.",
-    image: IMAGES.lamp,
-    alt: "A decorative lamp creating a warm glow",
-    icon: "lamp",
-  },
-  {
-    name: "Table & Shelf Accents",
-    note: "Small objects that bring charm to everyday spaces.",
-    image: IMAGES.decor,
-    alt: "Tasteful home decoration displayed on shelves",
-    icon: "home",
-  },
-];
-
 const ICONS = {
   gift: (
     <>
@@ -389,7 +364,7 @@ export default function Gifts() {
               <img
                 src={IMAGES.giftStack}
                 alt="A cheerful stack of gift boxes"
-                className="h-72 w-full rounded-lg object-cover sm:h-96 lg:h-[36rem]"
+                className="h-72 w-full rounded-lg object-cover sm:h-96 lg:h-144"
                 decoding="async"
                 fetchPriority="high"
               />
@@ -631,72 +606,6 @@ export default function Gifts() {
               </div>
             </article>
           ))}
-        </div>
-      </section>
-
-      {/* Home decoration */}
-      <section
-        id="home-decor"
-        className="scroll-mt-8 border-y border-[#E4DAD4] bg-[#F1ECE7]"
-      >
-        <div className="mx-auto max-w-6xl px-6 py-20 sm:px-8 lg:px-12 lg:py-24">
-          <SectionHeading
-            eyebrow="Home decoration items"
-            icon="home"
-            title="Gifts that make a house feel more like home."
-            copy="Discover warm, useful, and beautiful pieces for housewarmings, weddings, festive refreshes, or your own favourite corner."
-          />
-
-          <div className="mt-12 grid gap-5 lg:grid-cols-[1.18fr_0.82fr]">
-            <article className="group relative min-h-135 overflow-hidden rounded-xl bg-[#D9D0C9]">
-              <img
-                src={HOME_DECOR[0].image}
-                alt={HOME_DECOR[0].alt}
-                className="absolute inset-0 h-full w-full object-cover transition duration-500 motion-safe:group-hover:scale-[1.02]"
-                loading="lazy"
-                decoding="async"
-              />
-              <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-[#251D19] via-[#251D19]/75 to-transparent p-7 pt-28 text-white sm:p-9">
-                <span className="grid h-11 w-11 place-items-center rounded-lg bg-white/20 backdrop-blur-sm">
-                  <Icon name={HOME_DECOR[0].icon} className="h-5 w-5" />
-                </span>
-                <h3 className="mt-4 text-3xl font-black">
-                  {HOME_DECOR[0].name}
-                </h3>
-                <p className="mt-3 max-w-xl leading-7 text-[#ECE2DE]">
-                  {HOME_DECOR[0].note}
-                </p>
-              </div>
-            </article>
-
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
-              {HOME_DECOR.slice(1).map((item) => (
-                <article
-                  key={item.name}
-                  className="group grid overflow-hidden rounded-xl border border-[#DCD0C8] bg-white sm:grid-rows-[210px_1fr] lg:grid-cols-[0.95fr_1.05fr] lg:grid-rows-1"
-                >
-                  <div className="overflow-hidden bg-[#DDD4CD]">
-                    <img
-                      src={item.image}
-                      alt={item.alt}
-                      className="h-full min-h-56 w-full object-cover transition duration-500 motion-safe:group-hover:scale-[1.03]"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                  <div className="flex flex-col justify-center p-6">
-                    <span className="grid h-10 w-10 place-items-center rounded-lg bg-[#F5EAE4] text-[#7D3E35]">
-                      <Icon name={item.icon} className="h-5 w-5" />
-                    </span>
-                    <h3 className="mt-4 text-xl font-extrabold text-[#3D2520]">
-                      {item.name}
-                    </h3>
-                    <p className="mt-2 leading-7 text-[#77645C]">{item.note}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 
