@@ -213,7 +213,7 @@ const Home = () => {
 
   return (
     <main>
-      <section className="mt-28 flex min-h-0 w-full items-start justify-center px-4 pb-10 pt-7 sm:mt-20 sm:min-h-screen sm:items-center sm:px-6 sm:py-16 lg:mt-10">
+      <section className="mt-20 flex min-h-0 w-full items-start justify-center px-4 pb-10 pt-3 sm:mt-20 sm:min-h-screen sm:items-center sm:px-6 sm:py-16 lg:mt-10">
         <div className="flex min-h-0 w-full max-w-7xl flex-col gap-5 overflow-hidden rounded-3xl p-3 sm:gap-10 sm:p-6 lg:min-h-[45rem] lg:flex-row lg:gap-10 lg:rounded-4xl lg:p-12">
           <div className="flex w-full min-w-0 flex-col justify-center px-1 sm:px-2 lg:w-1/2 lg:px-8">
             <p className="mb-3 hidden text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b6b3f] sm:mb-4 sm:text-sm sm:tracking-[0.25em] lg:block">
