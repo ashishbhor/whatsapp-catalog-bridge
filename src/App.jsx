@@ -9,7 +9,7 @@ import Gifts from "./pages/Gifts";
 
 const App = () => {
   return (
-    <div className="min-h-screen text-white ">
+    <div className="min-h-screen w-full max-w-full overflow-x-clip text-white">
       <GrainBackground />
       <Navbar />
       <Routes>
