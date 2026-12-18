@@ -389,7 +389,7 @@ export default function Gifts() {
               <img
                 src={IMAGES.giftStack}
                 alt="A cheerful stack of gift boxes"
-                className="h-72 w-full rounded-lg object-cover sm:h-96 lg:h-[36rem]"
+                className="h-72 w-full rounded-lg object-cover sm:h-96 lg:h-144"
                 decoding="async"
                 fetchPriority="high"
               />
