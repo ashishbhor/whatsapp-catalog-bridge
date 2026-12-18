@@ -46,7 +46,7 @@ const Navbar = () => {
   return (
     <nav
       aria-label="Main navigation"
-      className={`fixed left-1/2 top-3 z-50 w-[calc(100%-1.5rem)] max-w-6xl -translate-x-1/2 rounded-2xl border border-white/15 bg-black/70 px-4 py-3 shadow-lg backdrop-blur-xl transition-all duration-300 sm:top-4 sm:px-6 sm:py-4 ${showNav ? "translate-y-0 opacity-100" : "-translate-y-32 pointer-events-none opacity-0"}`}
+      className={`fixed left-1/2 top-5 z-50 w-[calc(100%-1.5rem)] max-w-6xl -translate-x-1/2 rounded-2xl border border-white/15 bg-black/70 px-4 py-3 shadow-lg backdrop-blur-xl transition-all duration-300 sm:top-4 sm:px-6 sm:py-4 ${showNav ? "translate-y-0 opacity-100" : "-translate-y-32 pointer-events-none opacity-0"}`}
     >
       <div className="flex items-center justify-between gap-3">
         <Link to="/" className="flex min-w-0 items-center gap-2 text-lg font-bold text-white sm:text-xl">
